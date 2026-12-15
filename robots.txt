@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kuku-momo.github.io/ttapi-ad/sitemap.xml
